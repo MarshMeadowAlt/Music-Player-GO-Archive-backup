@@ -1,3 +1,7 @@
+> **Backup/clone of [MarshMeadow/Music-Player-GO-Archive](https://github.com/MarshMeadow/Music-Player-GO-Archive)** — mirrored copy for archival; development happens on the original repo.
+
+---
+
 <p align="center">
   <img width="128" src="https://github.com/enricocid/Music-Player-GO/blob/main/fastlane/metadata/android/en-US/images/icon.png" alt="Music Player GO icon">
 </p>
